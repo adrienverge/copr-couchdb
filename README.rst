@@ -49,7 +49,7 @@ file name must match the one of ``Source0`` in ``couhdb.spec``, e.g.
 
 .. code:: shell
 
- cp couchdb.service usr-bin-couchdb ~/rpmbuild/SOURCES
+ cp couchdb.service couchdb.sysusers usr-bin-couchdb ~/rpmbuild/SOURCES
  rpmbuild -bs couchdb.spec
  mock -r rocky+epel-9-x86_64 --rebuild ~/rpmbuild/SRPMS/couchdb-3.*.src.rpm
 
