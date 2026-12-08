@@ -10,7 +10,7 @@
 %global __brp_mangle_shebangs %{nil}
 
 Name:          couchdb
-Version:       3.5.3
+Version:       3.5.4
 Release:       1%{?dist}
 Summary:       A document database server, accessible via a RESTful JSON API
 Group:         Applications/Databases
@@ -21,7 +21,7 @@ Source1:       %{name}.service
 Source2:       %{name}.sysusers
 Source3:       usr-bin-couchdb
 # ICU 67.1 from EL9. Needed for couch_ejson_compare.so.
-Source4:       https://mirror.rabisu.com/mirrors/rockylinux/9.8/BaseOS/x86_64/os/Packages/l/libicu-67.1-10.el9_6.x86_64.rpm
+Source4:       https://dl.rockylinux.org/pub/rocky/9/BaseOS/x86_64/os/Packages/l/libicu-67.1-10.el9_6.x86_64.rpm
 
 BuildRequires: cpio
 BuildRequires: systemd
@@ -139,6 +139,9 @@ mkdir -p %{buildroot}%{_sharedstatedir}/%{name}
 
 
 %changelog
+* Tue Dec 08 2026 Hoël Iris 3.5.4-1
+- Update to CouchDB 3.5.4
+
 * Tue Oct 13 2026 Baptiste Ravier 3.5.3-1
 - Update to CouchDB 3.5.3
 - Repackage from the official RHEL9 RPM
