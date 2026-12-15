@@ -11,12 +11,12 @@
 
 Name:          couchdb
 Version:       3.5.4
-Release:       1%{?dist}
+Release:       2%{?dist}
 Summary:       A document database server, accessible via a RESTful JSON API
 Group:         Applications/Databases
 License:       Apache
 URL:           http://couchdb.apache.org/
-Source0:       https://apache.jfrog.io/artifactory/couchdb-rpm/el9/x86_64/couchdb-%{version}-1.el9.x86_64.rpm
+Source0:       https://apache.jfrog.io/artifactory/couchdb-rpm/el9/x86_64/couchdb-3.5.4.2-1.el9.x86_64.rpm
 Source1:       %{name}.service
 Source2:       %{name}.sysusers
 Source3:       usr-bin-couchdb
@@ -139,6 +139,9 @@ mkdir -p %{buildroot}%{_sharedstatedir}/%{name}
 
 
 %changelog
+* Tue Dec 15 2026 Hoël Iris 3.5.4-2
+- Update to CouchDB 3.5.4.2
+
 * Tue Dec 08 2026 Hoël Iris 3.5.4-1
 - Update to CouchDB 3.5.4
 
